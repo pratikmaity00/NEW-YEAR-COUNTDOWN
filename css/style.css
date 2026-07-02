@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: rgba(137, 103, 216, 0.874);
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.header {
+    text-align: center;
+}
+
+.header p {
+    font-size: 18px;
+    letter-spacing: 5px;
+    margin-bottom: 8px;
+}
+.header h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.countdown-wrapper {
+    background-color: rgba(82, 66, 82, 0.267);
+    padding-block: 30px;
+}
+
+.countdown-wrapper .container {
+    max-width: 600px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container div {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.common-padding {
+    padding-block: 250px;
+}
